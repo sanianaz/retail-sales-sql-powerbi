@@ -1,0 +1,501 @@
+sale_id,sale_date,customer_id,city,product,category,quantity,unit_price,unit_cost
+1,2026-01-07,82,Malmö,Mouse,Electronics,3,250,110
+2,2026-02-05,32,Stockholm,Desk,Furniture,1,2200,1400
+3,2026-06-01,87,Uppsala,Mouse,Electronics,4,250,110
+4,2026-01-24,5,Gothenburg,Laptop,Electronics,2,8500,6500
+5,2026-05-24,30,Malmö,Laptop,Electronics,2,8500,6500
+6,2026-02-26,92,Stockholm,Pen Set,Stationery,4,90,35
+7,2026-01-02,76,Stockholm,Chair,Furniture,2,1400,800
+8,2026-03-29,90,Malmö,Pen Set,Stationery,3,90,35
+9,2026-03-28,20,Stockholm,Desk,Furniture,1,2200,1400
+10,2026-01-25,12,Stockholm,Pen Set,Stationery,3,90,35
+11,2026-01-12,45,Gothenburg,Chair,Furniture,4,1400,800
+12,2026-04-07,69,Gothenburg,Mouse,Electronics,1,250,110
+13,2026-06-10,71,Uppsala,Chair,Furniture,3,1400,800
+14,2026-06-30,74,Malmö,Desk,Furniture,1,2200,1400
+15,2026-03-16,6,Malmö,Desk,Furniture,1,2200,1400
+16,2026-04-08,30,Malmö,Mouse,Electronics,3,250,110
+17,2026-02-11,59,Uppsala,Notebook,Stationery,3,65,25
+18,2026-06-21,46,Malmö,Desk,Furniture,3,2200,1400
+19,2026-06-05,90,Malmö,Mouse,Electronics,2,250,110
+20,2026-02-11,69,Gothenburg,Desk,Furniture,4,2200,1400
+21,2026-06-13,49,Gothenburg,Chair,Furniture,2,1400,800
+22,2026-01-15,88,Stockholm,Notebook,Stationery,2,65,25
+23,2026-04-13,5,Gothenburg,Notebook,Stationery,3,65,25
+24,2026-05-26,9,Gothenburg,Desk,Furniture,3,2200,1400
+25,2026-04-12,28,Stockholm,Monitor,Electronics,4,2700,1800
+26,2026-02-05,19,Uppsala,Chair,Furniture,2,1400,800
+27,2026-05-30,96,Stockholm,Chair,Furniture,4,1400,800
+28,2026-04-03,75,Uppsala,Pen Set,Stationery,2,90,35
+29,2026-01-24,18,Malmö,Monitor,Electronics,1,2700,1800
+30,2026-06-10,15,Uppsala,Headphones,Electronics,2,850,430
+31,2026-06-02,88,Stockholm,Pen Set,Stationery,1,90,35
+32,2026-06-02,50,Malmö,Pen Set,Stationery,4,90,35
+33,2026-05-22,68,Stockholm,Chair,Furniture,1,1400,800
+34,2026-06-24,88,Stockholm,Mouse,Electronics,3,250,110
+35,2026-01-29,99,Uppsala,Notebook,Stationery,3,65,25
+36,2026-04-27,56,Stockholm,Headphones,Electronics,1,850,430
+37,2026-05-09,93,Gothenburg,Chair,Furniture,2,1400,800
+38,2026-06-10,65,Gothenburg,Mouse,Electronics,3,250,110
+39,2026-02-09,82,Malmö,Desk,Furniture,3,2200,1400
+40,2026-05-19,98,Malmö,Headphones,Electronics,1,850,430
+41,2026-05-06,77,Gothenburg,Notebook,Stationery,1,65,25
+42,2026-03-20,15,Uppsala,Notebook,Stationery,2,65,25
+43,2026-05-26,8,Stockholm,Desk,Furniture,1,2200,1400
+44,2026-01-18,11,Uppsala,Monitor,Electronics,2,2700,1800
+45,2026-05-21,17,Gothenburg,Monitor,Electronics,2,2700,1800
+46,2026-02-24,34,Malmö,Pen Set,Stationery,2,90,35
+47,2026-04-13,92,Stockholm,Chair,Furniture,3,1400,800
+48,2026-01-31,57,Gothenburg,Monitor,Electronics,2,2700,1800
+49,2026-03-28,29,Gothenburg,Mouse,Electronics,1,250,110
+50,2026-05-31,76,Stockholm,Desk,Furniture,2,2200,1400
+51,2026-06-11,1,Gothenburg,Mouse,Electronics,1,250,110
+52,2026-01-09,30,Malmö,Mouse,Electronics,3,250,110
+53,2026-03-13,10,Malmö,Desk,Furniture,4,2200,1400
+54,2026-05-27,28,Stockholm,Headphones,Electronics,4,850,430
+55,2026-04-15,32,Stockholm,Monitor,Electronics,2,2700,1800
+56,2026-06-18,13,Gothenburg,Mouse,Electronics,4,250,110
+57,2026-04-16,46,Malmö,Pen Set,Stationery,4,90,35
+58,2026-06-22,94,Malmö,Laptop,Electronics,1,8500,6500
+59,2026-03-28,8,Stockholm,Pen Set,Stationery,1,90,35
+60,2026-02-18,32,Stockholm,Desk,Furniture,4,2200,1400
+61,2026-02-16,18,Malmö,Pen Set,Stationery,3,90,35
+62,2026-01-20,60,Stockholm,Desk,Furniture,4,2200,1400
+63,2026-01-13,71,Uppsala,Mouse,Electronics,1,250,110
+64,2026-02-12,12,Stockholm,Desk,Furniture,4,2200,1400
+65,2026-02-24,63,Uppsala,Monitor,Electronics,4,2700,1800
+66,2026-04-08,8,Stockholm,Headphones,Electronics,1,850,430
+67,2026-04-27,50,Malmö,Chair,Furniture,3,1400,800
+68,2026-02-09,55,Uppsala,Monitor,Electronics,2,2700,1800
+69,2026-01-15,38,Malmö,Desk,Furniture,1,2200,1400
+70,2026-01-15,96,Stockholm,Notebook,Stationery,1,65,25
+71,2026-05-09,75,Uppsala,Monitor,Electronics,2,2700,1800
+72,2026-02-17,8,Stockholm,Mouse,Electronics,1,250,110
+73,2026-06-22,77,Gothenburg,Mouse,Electronics,2,250,110
+74,2026-05-26,52,Stockholm,Mouse,Electronics,2,250,110
+75,2026-06-08,75,Uppsala,Laptop,Electronics,1,8500,6500
+76,2026-03-08,54,Malmö,Notebook,Stationery,2,65,25
+77,2026-03-03,86,Malmö,Notebook,Stationery,3,65,25
+78,2026-06-21,51,Uppsala,Headphones,Electronics,3,850,430
+79,2026-01-19,59,Uppsala,Notebook,Stationery,1,65,25
+80,2026-01-19,59,Uppsala,Mouse,Electronics,2,250,110
+81,2026-02-03,65,Gothenburg,Chair,Furniture,3,1400,800
+82,2026-04-05,9,Gothenburg,Desk,Furniture,3,2200,1400
+83,2026-05-20,21,Gothenburg,Monitor,Electronics,3,2700,1800
+84,2026-06-20,79,Uppsala,Laptop,Electronics,3,8500,6500
+85,2026-02-04,85,Gothenburg,Mouse,Electronics,3,250,110
+86,2026-05-22,15,Uppsala,Mouse,Electronics,2,250,110
+87,2026-06-04,35,Uppsala,Chair,Furniture,2,1400,800
+88,2026-02-22,92,Stockholm,Notebook,Stationery,3,65,25
+89,2026-03-06,65,Gothenburg,Monitor,Electronics,1,2700,1800
+90,2026-03-12,12,Stockholm,Pen Set,Stationery,1,90,35
+91,2026-02-03,1,Gothenburg,Notebook,Stationery,3,65,25
+92,2026-05-22,21,Gothenburg,Monitor,Electronics,4,2700,1800
+93,2026-01-29,72,Stockholm,Laptop,Electronics,1,8500,6500
+94,2026-05-20,89,Gothenburg,Headphones,Electronics,1,850,430
+95,2026-04-21,48,Stockholm,Headphones,Electronics,2,850,430
+96,2026-04-04,6,Malmö,Chair,Furniture,1,1400,800
+97,2026-06-24,46,Malmö,Desk,Furniture,2,2200,1400
+98,2026-04-01,86,Malmö,Mouse,Electronics,4,250,110
+99,2026-03-02,80,Stockholm,Headphones,Electronics,2,850,430
+100,2026-01-07,23,Uppsala,Pen Set,Stationery,2,90,35
+101,2026-04-16,95,Uppsala,Notebook,Stationery,2,65,25
+102,2026-06-29,35,Uppsala,Headphones,Electronics,1,850,430
+103,2026-05-01,49,Gothenburg,Laptop,Electronics,2,8500,6500
+104,2026-03-31,26,Malmö,Monitor,Electronics,3,2700,1800
+105,2026-01-07,30,Malmö,Desk,Furniture,2,2200,1400
+106,2026-03-13,52,Stockholm,Notebook,Stationery,1,65,25
+107,2026-03-31,99,Uppsala,Chair,Furniture,4,1400,800
+108,2026-01-08,87,Uppsala,Notebook,Stationery,1,65,25
+109,2026-05-29,34,Malmö,Headphones,Electronics,3,850,430
+110,2026-06-02,5,Gothenburg,Mouse,Electronics,4,250,110
+111,2026-04-22,45,Gothenburg,Notebook,Stationery,1,65,25
+112,2026-03-07,50,Malmö,Desk,Furniture,1,2200,1400
+113,2026-01-01,91,Uppsala,Pen Set,Stationery,2,90,35
+114,2026-01-18,47,Uppsala,Pen Set,Stationery,3,90,35
+115,2026-06-19,80,Stockholm,Notebook,Stationery,1,65,25
+116,2026-05-10,93,Gothenburg,Chair,Furniture,3,1400,800
+117,2026-03-25,86,Malmö,Pen Set,Stationery,4,90,35
+118,2026-05-22,90,Malmö,Chair,Furniture,2,1400,800
+119,2026-06-20,25,Gothenburg,Pen Set,Stationery,4,90,35
+120,2026-06-07,87,Uppsala,Headphones,Electronics,3,850,430
+121,2026-03-19,52,Stockholm,Laptop,Electronics,3,8500,6500
+122,2026-05-29,27,Uppsala,Pen Set,Stationery,3,90,35
+123,2026-04-24,60,Stockholm,Monitor,Electronics,2,2700,1800
+124,2026-02-13,66,Malmö,Monitor,Electronics,1,2700,1800
+125,2026-01-24,37,Gothenburg,Notebook,Stationery,2,65,25
+126,2026-02-27,87,Uppsala,Chair,Furniture,2,1400,800
+127,2026-01-12,19,Uppsala,Laptop,Electronics,2,8500,6500
+128,2026-04-27,61,Gothenburg,Mouse,Electronics,4,250,110
+129,2026-06-28,81,Gothenburg,Desk,Furniture,4,2200,1400
+130,2026-03-04,64,Stockholm,Pen Set,Stationery,2,90,35
+131,2026-01-28,84,Stockholm,Laptop,Electronics,4,8500,6500
+132,2026-06-28,29,Gothenburg,Headphones,Electronics,4,850,430
+133,2026-02-01,7,Uppsala,Desk,Furniture,4,2200,1400
+134,2026-06-20,18,Malmö,Monitor,Electronics,3,2700,1800
+135,2026-06-06,97,Gothenburg,Monitor,Electronics,4,2700,1800
+136,2026-02-10,71,Uppsala,Monitor,Electronics,4,2700,1800
+137,2026-03-05,58,Malmö,Chair,Furniture,3,1400,800
+138,2026-06-10,99,Uppsala,Monitor,Electronics,2,2700,1800
+139,2026-01-20,36,Stockholm,Monitor,Electronics,3,2700,1800
+140,2026-03-27,31,Uppsala,Chair,Furniture,3,1400,800
+141,2026-02-05,70,Malmö,Mouse,Electronics,2,250,110
+142,2026-06-27,30,Malmö,Pen Set,Stationery,2,90,35
+143,2026-01-17,91,Uppsala,Desk,Furniture,4,2200,1400
+144,2026-05-19,53,Gothenburg,Notebook,Stationery,4,65,25
+145,2026-02-22,54,Malmö,Laptop,Electronics,4,8500,6500
+146,2026-05-28,50,Malmö,Laptop,Electronics,4,8500,6500
+147,2026-04-01,62,Malmö,Laptop,Electronics,3,8500,6500
+148,2026-04-18,97,Gothenburg,Pen Set,Stationery,2,90,35
+149,2026-03-11,63,Uppsala,Desk,Furniture,4,2200,1400
+150,2026-04-10,63,Uppsala,Laptop,Electronics,3,8500,6500
+151,2026-02-12,86,Malmö,Pen Set,Stationery,4,90,35
+152,2026-04-11,17,Gothenburg,Laptop,Electronics,1,8500,6500
+153,2026-02-04,11,Uppsala,Pen Set,Stationery,4,90,35
+154,2026-03-08,24,Stockholm,Laptop,Electronics,4,8500,6500
+155,2026-04-27,42,Malmö,Desk,Furniture,3,2200,1400
+156,2026-03-13,44,Stockholm,Pen Set,Stationery,4,90,35
+157,2026-05-01,33,Gothenburg,Mouse,Electronics,1,250,110
+158,2026-03-31,96,Stockholm,Laptop,Electronics,2,8500,6500
+159,2026-06-16,84,Stockholm,Mouse,Electronics,1,250,110
+160,2026-03-05,97,Gothenburg,Laptop,Electronics,2,8500,6500
+161,2026-03-03,3,Uppsala,Headphones,Electronics,2,850,430
+162,2026-05-25,61,Gothenburg,Mouse,Electronics,2,250,110
+163,2026-04-05,60,Stockholm,Chair,Furniture,2,1400,800
+164,2026-02-11,78,Malmö,Mouse,Electronics,3,250,110
+165,2026-03-21,14,Malmö,Laptop,Electronics,4,8500,6500
+166,2026-01-20,51,Uppsala,Desk,Furniture,2,2200,1400
+167,2026-06-25,14,Malmö,Chair,Furniture,1,1400,800
+168,2026-03-30,73,Gothenburg,Laptop,Electronics,4,8500,6500
+169,2026-01-18,85,Gothenburg,Notebook,Stationery,3,65,25
+170,2026-05-06,2,Malmö,Pen Set,Stationery,1,90,35
+171,2026-06-12,56,Stockholm,Notebook,Stationery,4,65,25
+172,2026-04-22,91,Uppsala,Headphones,Electronics,2,850,430
+173,2026-06-07,94,Malmö,Chair,Furniture,4,1400,800
+174,2026-06-01,60,Stockholm,Pen Set,Stationery,3,90,35
+175,2026-01-23,42,Malmö,Desk,Furniture,3,2200,1400
+176,2026-04-29,58,Malmö,Desk,Furniture,4,2200,1400
+177,2026-05-07,44,Stockholm,Laptop,Electronics,3,8500,6500
+178,2026-02-24,24,Stockholm,Monitor,Electronics,3,2700,1800
+179,2026-03-13,34,Malmö,Notebook,Stationery,3,65,25
+180,2026-05-13,72,Stockholm,Laptop,Electronics,2,8500,6500
+181,2026-04-15,11,Uppsala,Desk,Furniture,4,2200,1400
+182,2026-06-26,72,Stockholm,Desk,Furniture,4,2200,1400
+183,2026-04-25,83,Uppsala,Monitor,Electronics,1,2700,1800
+184,2026-02-26,12,Stockholm,Chair,Furniture,4,1400,800
+185,2026-03-20,89,Gothenburg,Desk,Furniture,3,2200,1400
+186,2026-04-19,61,Gothenburg,Notebook,Stationery,3,65,25
+187,2026-03-11,46,Malmö,Monitor,Electronics,3,2700,1800
+188,2026-01-31,33,Gothenburg,Desk,Furniture,2,2200,1400
+189,2026-05-18,41,Gothenburg,Mouse,Electronics,2,250,110
+190,2026-05-04,25,Gothenburg,Desk,Furniture,3,2200,1400
+191,2026-01-26,93,Gothenburg,Chair,Furniture,2,1400,800
+192,2026-04-03,38,Malmö,Desk,Furniture,2,2200,1400
+193,2026-05-17,39,Uppsala,Laptop,Electronics,2,8500,6500
+194,2026-01-14,36,Stockholm,Laptop,Electronics,3,8500,6500
+195,2026-06-13,90,Malmö,Headphones,Electronics,4,850,430
+196,2026-05-27,14,Malmö,Laptop,Electronics,3,8500,6500
+197,2026-04-23,61,Gothenburg,Monitor,Electronics,3,2700,1800
+198,2026-03-06,24,Stockholm,Laptop,Electronics,4,8500,6500
+199,2026-04-13,15,Uppsala,Mouse,Electronics,4,250,110
+200,2026-02-08,10,Malmö,Laptop,Electronics,2,8500,6500
+201,2026-01-22,73,Gothenburg,Chair,Furniture,2,1400,800
+202,2026-06-05,16,Stockholm,Pen Set,Stationery,2,90,35
+203,2026-04-26,100,Stockholm,Pen Set,Stationery,4,90,35
+204,2026-03-20,39,Uppsala,Pen Set,Stationery,1,90,35
+205,2026-02-23,79,Uppsala,Mouse,Electronics,2,250,110
+206,2026-02-10,34,Malmö,Mouse,Electronics,2,250,110
+207,2026-02-10,23,Uppsala,Mouse,Electronics,1,250,110
+208,2026-06-26,53,Gothenburg,Monitor,Electronics,4,2700,1800
+209,2026-03-01,38,Malmö,Laptop,Electronics,3,8500,6500
+210,2026-06-29,91,Uppsala,Chair,Furniture,4,1400,800
+211,2026-03-09,10,Malmö,Desk,Furniture,2,2200,1400
+212,2026-05-20,55,Uppsala,Mouse,Electronics,2,250,110
+213,2026-03-10,83,Uppsala,Headphones,Electronics,2,850,430
+214,2026-02-12,10,Malmö,Laptop,Electronics,3,8500,6500
+215,2026-04-23,77,Gothenburg,Chair,Furniture,1,1400,800
+216,2026-06-29,60,Stockholm,Chair,Furniture,4,1400,800
+217,2026-04-23,35,Uppsala,Monitor,Electronics,1,2700,1800
+218,2026-04-21,77,Gothenburg,Laptop,Electronics,3,8500,6500
+219,2026-01-07,78,Malmö,Chair,Furniture,1,1400,800
+220,2026-06-22,30,Malmö,Laptop,Electronics,3,8500,6500
+221,2026-02-14,74,Malmö,Laptop,Electronics,4,8500,6500
+222,2026-03-13,67,Uppsala,Monitor,Electronics,2,2700,1800
+223,2026-06-12,75,Uppsala,Pen Set,Stationery,4,90,35
+224,2026-03-31,12,Stockholm,Monitor,Electronics,4,2700,1800
+225,2026-06-21,43,Uppsala,Notebook,Stationery,1,65,25
+226,2026-04-16,21,Gothenburg,Notebook,Stationery,4,65,25
+227,2026-05-21,37,Gothenburg,Pen Set,Stationery,1,90,35
+228,2026-03-22,59,Uppsala,Mouse,Electronics,3,250,110
+229,2026-04-14,42,Malmö,Mouse,Electronics,1,250,110
+230,2026-04-16,85,Gothenburg,Monitor,Electronics,1,2700,1800
+231,2026-06-09,25,Gothenburg,Notebook,Stationery,4,65,25
+232,2026-01-14,81,Gothenburg,Monitor,Electronics,2,2700,1800
+233,2026-03-15,35,Uppsala,Headphones,Electronics,4,850,430
+234,2026-02-01,90,Malmö,Monitor,Electronics,1,2700,1800
+235,2026-02-10,81,Gothenburg,Desk,Furniture,3,2200,1400
+236,2026-05-22,71,Uppsala,Laptop,Electronics,4,8500,6500
+237,2026-01-30,12,Stockholm,Desk,Furniture,4,2200,1400
+238,2026-05-08,16,Stockholm,Headphones,Electronics,3,850,430
+239,2026-04-17,66,Malmö,Chair,Furniture,4,1400,800
+240,2026-04-27,61,Gothenburg,Desk,Furniture,2,2200,1400
+241,2026-06-03,50,Malmö,Desk,Furniture,2,2200,1400
+242,2026-04-17,9,Gothenburg,Chair,Furniture,3,1400,800
+243,2026-01-01,65,Gothenburg,Chair,Furniture,3,1400,800
+244,2026-05-31,93,Gothenburg,Chair,Furniture,4,1400,800
+245,2026-05-18,20,Stockholm,Monitor,Electronics,4,2700,1800
+246,2026-05-22,45,Gothenburg,Notebook,Stationery,4,65,25
+247,2026-02-18,59,Uppsala,Notebook,Stationery,2,65,25
+248,2026-03-01,74,Malmö,Pen Set,Stationery,4,90,35
+249,2026-05-02,6,Malmö,Notebook,Stationery,4,65,25
+250,2026-05-07,50,Malmö,Headphones,Electronics,1,850,430
+251,2026-01-26,17,Gothenburg,Notebook,Stationery,4,65,25
+252,2026-01-04,13,Gothenburg,Monitor,Electronics,2,2700,1800
+253,2026-01-20,53,Gothenburg,Headphones,Electronics,4,850,430
+254,2026-06-09,34,Malmö,Notebook,Stationery,4,65,25
+255,2026-03-26,84,Stockholm,Mouse,Electronics,4,250,110
+256,2026-05-19,41,Gothenburg,Monitor,Electronics,1,2700,1800
+257,2026-03-02,80,Stockholm,Mouse,Electronics,3,250,110
+258,2026-04-22,30,Malmö,Mouse,Electronics,1,250,110
+259,2026-04-24,98,Malmö,Mouse,Electronics,2,250,110
+260,2026-01-08,89,Gothenburg,Chair,Furniture,1,1400,800
+261,2026-03-17,42,Malmö,Laptop,Electronics,3,8500,6500
+262,2026-02-07,48,Stockholm,Pen Set,Stationery,2,90,35
+263,2026-05-25,68,Stockholm,Pen Set,Stationery,2,90,35
+264,2026-01-21,22,Malmö,Headphones,Electronics,4,850,430
+265,2026-05-08,80,Stockholm,Desk,Furniture,2,2200,1400
+266,2026-06-13,30,Malmö,Monitor,Electronics,3,2700,1800
+267,2026-06-20,59,Uppsala,Chair,Furniture,1,1400,800
+268,2026-06-23,60,Stockholm,Chair,Furniture,2,1400,800
+269,2026-03-30,10,Malmö,Monitor,Electronics,3,2700,1800
+270,2026-06-26,82,Malmö,Pen Set,Stationery,3,90,35
+271,2026-02-20,59,Uppsala,Chair,Furniture,4,1400,800
+272,2026-03-02,62,Malmö,Mouse,Electronics,4,250,110
+273,2026-05-28,74,Malmö,Notebook,Stationery,3,65,25
+274,2026-01-06,90,Malmö,Chair,Furniture,4,1400,800
+275,2026-05-25,36,Stockholm,Laptop,Electronics,1,8500,6500
+276,2026-03-15,78,Malmö,Monitor,Electronics,2,2700,1800
+277,2026-02-26,78,Malmö,Notebook,Stationery,2,65,25
+278,2026-06-23,80,Stockholm,Chair,Furniture,2,1400,800
+279,2026-06-10,81,Gothenburg,Mouse,Electronics,1,250,110
+280,2026-01-09,40,Stockholm,Monitor,Electronics,3,2700,1800
+281,2026-01-24,94,Malmö,Headphones,Electronics,3,850,430
+282,2026-02-14,42,Malmö,Pen Set,Stationery,2,90,35
+283,2026-05-16,17,Gothenburg,Notebook,Stationery,3,65,25
+284,2026-05-04,22,Malmö,Chair,Furniture,3,1400,800
+285,2026-01-30,96,Stockholm,Notebook,Stationery,4,65,25
+286,2026-02-27,10,Malmö,Headphones,Electronics,4,850,430
+287,2026-01-24,72,Stockholm,Notebook,Stationery,4,65,25
+288,2026-05-18,2,Malmö,Chair,Furniture,1,1400,800
+289,2026-06-22,59,Uppsala,Notebook,Stationery,3,65,25
+290,2026-06-13,75,Uppsala,Pen Set,Stationery,3,90,35
+291,2026-05-01,14,Malmö,Desk,Furniture,1,2200,1400
+292,2026-06-06,80,Stockholm,Notebook,Stationery,2,65,25
+293,2026-06-12,83,Uppsala,Mouse,Electronics,4,250,110
+294,2026-06-16,90,Malmö,Chair,Furniture,4,1400,800
+295,2026-01-12,15,Uppsala,Headphones,Electronics,1,850,430
+296,2026-01-30,39,Uppsala,Monitor,Electronics,1,2700,1800
+297,2026-04-10,31,Uppsala,Headphones,Electronics,4,850,430
+298,2026-05-31,48,Stockholm,Pen Set,Stationery,2,90,35
+299,2026-05-06,54,Malmö,Mouse,Electronics,4,250,110
+300,2026-06-26,36,Stockholm,Laptop,Electronics,3,8500,6500
+301,2026-04-24,28,Stockholm,Monitor,Electronics,2,2700,1800
+302,2026-06-25,47,Uppsala,Mouse,Electronics,3,250,110
+303,2026-01-16,70,Malmö,Notebook,Stationery,4,65,25
+304,2026-02-01,36,Stockholm,Desk,Furniture,4,2200,1400
+305,2026-06-14,12,Stockholm,Desk,Furniture,1,2200,1400
+306,2026-03-04,7,Uppsala,Notebook,Stationery,2,65,25
+307,2026-01-18,73,Gothenburg,Desk,Furniture,2,2200,1400
+308,2026-03-01,76,Stockholm,Desk,Furniture,3,2200,1400
+309,2026-06-02,100,Stockholm,Headphones,Electronics,1,850,430
+310,2026-02-03,36,Stockholm,Headphones,Electronics,3,850,430
+311,2026-06-19,23,Uppsala,Mouse,Electronics,1,250,110
+312,2026-04-02,17,Gothenburg,Laptop,Electronics,2,8500,6500
+313,2026-01-05,76,Stockholm,Notebook,Stationery,2,65,25
+314,2026-02-02,34,Malmö,Laptop,Electronics,4,8500,6500
+315,2026-01-17,68,Stockholm,Mouse,Electronics,4,250,110
+316,2026-05-12,58,Malmö,Notebook,Stationery,1,65,25
+317,2026-06-07,58,Malmö,Desk,Furniture,1,2200,1400
+318,2026-04-28,94,Malmö,Chair,Furniture,1,1400,800
+319,2026-04-13,8,Stockholm,Monitor,Electronics,4,2700,1800
+320,2026-05-06,88,Stockholm,Mouse,Electronics,4,250,110
+321,2026-03-24,10,Malmö,Mouse,Electronics,2,250,110
+322,2026-03-12,9,Gothenburg,Headphones,Electronics,3,850,430
+323,2026-04-27,49,Gothenburg,Chair,Furniture,4,1400,800
+324,2026-06-17,13,Gothenburg,Mouse,Electronics,2,250,110
+325,2026-02-28,56,Stockholm,Monitor,Electronics,4,2700,1800
+326,2026-04-13,44,Stockholm,Monitor,Electronics,4,2700,1800
+327,2026-03-22,94,Malmö,Mouse,Electronics,4,250,110
+328,2026-04-06,41,Gothenburg,Chair,Furniture,2,1400,800
+329,2026-01-18,88,Stockholm,Monitor,Electronics,1,2700,1800
+330,2026-04-21,11,Uppsala,Mouse,Electronics,1,250,110
+331,2026-02-03,96,Stockholm,Notebook,Stationery,1,65,25
+332,2026-06-21,76,Stockholm,Notebook,Stationery,1,65,25
+333,2026-06-20,53,Gothenburg,Notebook,Stationery,4,65,25
+334,2026-03-15,93,Gothenburg,Laptop,Electronics,3,8500,6500
+335,2026-05-28,46,Malmö,Mouse,Electronics,2,250,110
+336,2026-02-27,20,Stockholm,Monitor,Electronics,1,2700,1800
+337,2026-01-30,45,Gothenburg,Notebook,Stationery,3,65,25
+338,2026-04-20,74,Malmö,Desk,Furniture,1,2200,1400
+339,2026-01-08,78,Malmö,Chair,Furniture,2,1400,800
+340,2026-03-28,35,Uppsala,Chair,Furniture,3,1400,800
+341,2026-02-06,1,Gothenburg,Headphones,Electronics,4,850,430
+342,2026-06-12,9,Gothenburg,Headphones,Electronics,1,850,430
+343,2026-04-07,12,Stockholm,Desk,Furniture,4,2200,1400
+344,2026-02-10,59,Uppsala,Notebook,Stationery,3,65,25
+345,2026-05-26,40,Stockholm,Notebook,Stationery,1,65,25
+346,2026-02-10,7,Uppsala,Headphones,Electronics,1,850,430
+347,2026-03-11,87,Uppsala,Mouse,Electronics,4,250,110
+348,2026-05-05,85,Gothenburg,Pen Set,Stationery,4,90,35
+349,2026-02-25,54,Malmö,Chair,Furniture,1,1400,800
+350,2026-01-29,45,Gothenburg,Pen Set,Stationery,3,90,35
+351,2026-05-15,87,Uppsala,Monitor,Electronics,3,2700,1800
+352,2026-04-12,6,Malmö,Desk,Furniture,1,2200,1400
+353,2026-03-19,1,Gothenburg,Desk,Furniture,2,2200,1400
+354,2026-03-07,99,Uppsala,Headphones,Electronics,3,850,430
+355,2026-01-02,42,Malmö,Mouse,Electronics,4,250,110
+356,2026-02-14,96,Stockholm,Pen Set,Stationery,2,90,35
+357,2026-05-09,49,Gothenburg,Desk,Furniture,3,2200,1400
+358,2026-01-11,10,Malmö,Pen Set,Stationery,4,90,35
+359,2026-01-20,3,Uppsala,Monitor,Electronics,3,2700,1800
+360,2026-05-27,74,Malmö,Pen Set,Stationery,4,90,35
+361,2026-03-16,91,Uppsala,Pen Set,Stationery,1,90,35
+362,2026-03-25,52,Stockholm,Laptop,Electronics,2,8500,6500
+363,2026-06-26,80,Stockholm,Monitor,Electronics,3,2700,1800
+364,2026-01-28,12,Stockholm,Pen Set,Stationery,2,90,35
+365,2026-05-15,56,Stockholm,Pen Set,Stationery,1,90,35
+366,2026-03-28,51,Uppsala,Chair,Furniture,2,1400,800
+367,2026-01-20,43,Uppsala,Headphones,Electronics,1,850,430
+368,2026-03-31,68,Stockholm,Desk,Furniture,3,2200,1400
+369,2026-03-02,94,Malmö,Headphones,Electronics,1,850,430
+370,2026-02-20,19,Uppsala,Chair,Furniture,2,1400,800
+371,2026-06-17,78,Malmö,Headphones,Electronics,1,850,430
+372,2026-04-29,23,Uppsala,Monitor,Electronics,4,2700,1800
+373,2026-06-10,88,Stockholm,Notebook,Stationery,3,65,25
+374,2026-01-18,20,Stockholm,Monitor,Electronics,4,2700,1800
+375,2026-03-12,57,Gothenburg,Chair,Furniture,1,1400,800
+376,2026-03-21,46,Malmö,Mouse,Electronics,4,250,110
+377,2026-01-15,58,Malmö,Laptop,Electronics,3,8500,6500
+378,2026-06-15,37,Gothenburg,Mouse,Electronics,1,250,110
+379,2026-04-29,79,Uppsala,Pen Set,Stationery,1,90,35
+380,2026-03-24,58,Malmö,Desk,Furniture,4,2200,1400
+381,2026-01-16,65,Gothenburg,Headphones,Electronics,4,850,430
+382,2026-01-22,14,Malmö,Notebook,Stationery,2,65,25
+383,2026-04-23,6,Malmö,Desk,Furniture,4,2200,1400
+384,2026-04-04,68,Stockholm,Headphones,Electronics,3,850,430
+385,2026-04-15,37,Gothenburg,Pen Set,Stationery,3,90,35
+386,2026-06-11,87,Uppsala,Laptop,Electronics,3,8500,6500
+387,2026-01-25,9,Gothenburg,Notebook,Stationery,4,65,25
+388,2026-06-18,37,Gothenburg,Chair,Furniture,2,1400,800
+389,2026-05-30,43,Uppsala,Mouse,Electronics,2,250,110
+390,2026-06-17,45,Gothenburg,Chair,Furniture,4,1400,800
+391,2026-03-21,17,Gothenburg,Mouse,Electronics,4,250,110
+392,2026-02-02,83,Uppsala,Notebook,Stationery,1,65,25
+393,2026-05-11,83,Uppsala,Pen Set,Stationery,3,90,35
+394,2026-03-21,3,Uppsala,Notebook,Stationery,2,65,25
+395,2026-05-05,28,Stockholm,Notebook,Stationery,2,65,25
+396,2026-02-09,29,Gothenburg,Headphones,Electronics,1,850,430
+397,2026-05-10,38,Malmö,Mouse,Electronics,1,250,110
+398,2026-06-08,85,Gothenburg,Notebook,Stationery,2,65,25
+399,2026-02-09,77,Gothenburg,Pen Set,Stationery,2,90,35
+400,2026-04-23,24,Stockholm,Headphones,Electronics,1,850,430
+401,2026-06-23,53,Gothenburg,Notebook,Stationery,2,65,25
+402,2026-04-25,57,Gothenburg,Chair,Furniture,2,1400,800
+403,2026-03-21,69,Gothenburg,Desk,Furniture,4,2200,1400
+404,2026-06-23,25,Gothenburg,Notebook,Stationery,4,65,25
+405,2026-04-08,60,Stockholm,Chair,Furniture,4,1400,800
+406,2026-06-04,21,Gothenburg,Desk,Furniture,2,2200,1400
+407,2026-06-14,33,Gothenburg,Laptop,Electronics,4,8500,6500
+408,2026-05-13,48,Stockholm,Mouse,Electronics,1,250,110
+409,2026-02-11,37,Gothenburg,Mouse,Electronics,3,250,110
+410,2026-04-22,58,Malmö,Headphones,Electronics,1,850,430
+411,2026-03-31,29,Gothenburg,Monitor,Electronics,1,2700,1800
+412,2026-04-12,54,Malmö,Laptop,Electronics,3,8500,6500
+413,2026-01-21,31,Uppsala,Pen Set,Stationery,3,90,35
+414,2026-03-23,29,Gothenburg,Laptop,Electronics,1,8500,6500
+415,2026-02-07,92,Stockholm,Notebook,Stationery,2,65,25
+416,2026-05-01,5,Gothenburg,Chair,Furniture,2,1400,800
+417,2026-04-25,98,Malmö,Monitor,Electronics,1,2700,1800
+418,2026-03-07,11,Uppsala,Laptop,Electronics,2,8500,6500
+419,2026-01-29,20,Stockholm,Pen Set,Stationery,3,90,35
+420,2026-02-01,31,Uppsala,Chair,Furniture,1,1400,800
+421,2026-06-13,31,Uppsala,Pen Set,Stationery,4,90,35
+422,2026-05-08,9,Gothenburg,Mouse,Electronics,1,250,110
+423,2026-02-06,81,Gothenburg,Desk,Furniture,3,2200,1400
+424,2026-06-07,55,Uppsala,Laptop,Electronics,3,8500,6500
+425,2026-02-17,31,Uppsala,Pen Set,Stationery,1,90,35
+426,2026-01-18,68,Stockholm,Notebook,Stationery,1,65,25
+427,2026-01-12,50,Malmö,Monitor,Electronics,4,2700,1800
+428,2026-01-05,48,Stockholm,Chair,Furniture,3,1400,800
+429,2026-03-03,9,Gothenburg,Notebook,Stationery,1,65,25
+430,2026-02-04,99,Uppsala,Notebook,Stationery,1,65,25
+431,2026-06-14,46,Malmö,Notebook,Stationery,2,65,25
+432,2026-06-28,100,Stockholm,Monitor,Electronics,4,2700,1800
+433,2026-02-04,81,Gothenburg,Headphones,Electronics,1,850,430
+434,2026-01-10,92,Stockholm,Monitor,Electronics,3,2700,1800
+435,2026-02-21,26,Malmö,Laptop,Electronics,1,8500,6500
+436,2026-05-12,41,Gothenburg,Chair,Furniture,4,1400,800
+437,2026-03-06,70,Malmö,Monitor,Electronics,1,2700,1800
+438,2026-03-15,97,Gothenburg,Desk,Furniture,3,2200,1400
+439,2026-06-17,100,Stockholm,Laptop,Electronics,3,8500,6500
+440,2026-04-05,35,Uppsala,Mouse,Electronics,4,250,110
+441,2026-04-09,52,Stockholm,Monitor,Electronics,3,2700,1800
+442,2026-06-27,24,Stockholm,Monitor,Electronics,4,2700,1800
+443,2026-01-22,48,Stockholm,Chair,Furniture,4,1400,800
+444,2026-06-04,11,Uppsala,Pen Set,Stationery,2,90,35
+445,2026-03-24,70,Malmö,Chair,Furniture,1,1400,800
+446,2026-06-19,11,Uppsala,Notebook,Stationery,3,65,25
+447,2026-06-04,40,Stockholm,Monitor,Electronics,4,2700,1800
+448,2026-03-31,22,Malmö,Monitor,Electronics,4,2700,1800
+449,2026-06-07,6,Malmö,Notebook,Stationery,4,65,25
+450,2026-01-20,36,Stockholm,Laptop,Electronics,4,8500,6500
+451,2026-01-08,47,Uppsala,Headphones,Electronics,2,850,430
+452,2026-01-09,78,Malmö,Monitor,Electronics,2,2700,1800
+453,2026-06-15,9,Gothenburg,Desk,Furniture,3,2200,1400
+454,2026-05-26,47,Uppsala,Pen Set,Stationery,1,90,35
+455,2026-06-23,78,Malmö,Headphones,Electronics,4,850,430
+456,2026-04-24,48,Stockholm,Notebook,Stationery,1,65,25
+457,2026-05-16,74,Malmö,Headphones,Electronics,3,850,430
+458,2026-06-16,51,Uppsala,Notebook,Stationery,3,65,25
+459,2026-01-07,32,Stockholm,Mouse,Electronics,2,250,110
+460,2026-05-24,64,Stockholm,Pen Set,Stationery,1,90,35
+461,2026-06-30,34,Malmö,Chair,Furniture,4,1400,800
+462,2026-06-27,28,Stockholm,Chair,Furniture,4,1400,800
+463,2026-02-04,26,Malmö,Mouse,Electronics,1,250,110
+464,2026-04-24,58,Malmö,Headphones,Electronics,1,850,430
+465,2026-06-20,88,Stockholm,Notebook,Stationery,3,65,25
+466,2026-05-21,91,Uppsala,Mouse,Electronics,3,250,110
+467,2026-06-29,39,Uppsala,Headphones,Electronics,2,850,430
+468,2026-02-01,47,Uppsala,Desk,Furniture,2,2200,1400
+469,2026-05-07,18,Malmö,Desk,Furniture,1,2200,1400
+470,2026-04-30,47,Uppsala,Notebook,Stationery,2,65,25
+471,2026-01-17,79,Uppsala,Mouse,Electronics,3,250,110
+472,2026-05-15,51,Uppsala,Monitor,Electronics,4,2700,1800
+473,2026-05-28,99,Uppsala,Pen Set,Stationery,1,90,35
+474,2026-06-14,17,Gothenburg,Notebook,Stationery,1,65,25
+475,2026-06-24,58,Malmö,Monitor,Electronics,3,2700,1800
+476,2026-02-03,17,Gothenburg,Headphones,Electronics,4,850,430
+477,2026-02-01,65,Gothenburg,Laptop,Electronics,2,8500,6500
+478,2026-02-11,39,Uppsala,Headphones,Electronics,3,850,430
+479,2026-03-30,91,Uppsala,Desk,Furniture,3,2200,1400
+480,2026-02-20,11,Uppsala,Chair,Furniture,3,1400,800
+481,2026-06-07,17,Gothenburg,Chair,Furniture,1,1400,800
+482,2026-06-01,65,Gothenburg,Headphones,Electronics,2,850,430
+483,2026-05-25,22,Malmö,Notebook,Stationery,1,65,25
+484,2026-01-12,4,Stockholm,Mouse,Electronics,3,250,110
+485,2026-05-27,84,Stockholm,Desk,Furniture,4,2200,1400
+486,2026-05-08,80,Stockholm,Laptop,Electronics,3,8500,6500
+487,2026-05-04,83,Uppsala,Chair,Furniture,2,1400,800
+488,2026-03-18,88,Stockholm,Pen Set,Stationery,4,90,35
+489,2026-02-10,10,Malmö,Laptop,Electronics,4,8500,6500
+490,2026-04-29,54,Malmö,Monitor,Electronics,2,2700,1800
+491,2026-03-22,44,Stockholm,Headphones,Electronics,3,850,430
+492,2026-04-13,94,Malmö,Notebook,Stationery,2,65,25
+493,2026-05-12,98,Malmö,Notebook,Stationery,1,65,25
+494,2026-04-30,41,Gothenburg,Desk,Furniture,1,2200,1400
+495,2026-03-05,35,Uppsala,Monitor,Electronics,2,2700,1800
+496,2026-03-16,13,Gothenburg,Laptop,Electronics,4,8500,6500
+497,2026-03-05,79,Uppsala,Pen Set,Stationery,2,90,35
+498,2026-02-18,42,Malmö,Notebook,Stationery,2,65,25
+499,2026-05-08,64,Stockholm,Monitor,Electronics,3,2700,1800
+500,2026-01-24,64,Stockholm,Laptop,Electronics,4,8500,6500
