@@ -5,7 +5,13 @@
 USE retail_portfolio;
 
 -- Check 1: Record count reconciliation
-SELECT COUNT(*) AS total_records
+SELECT
+    COUNT(*) AS actual_records,
+    500 AS expected_records,
+    CASE
+        WHEN COUNT(*) = 500 THEN 'PASS'
+        ELSE 'FAIL'
+    END AS validation_status
 FROM retail_sales;
 
 -- Check 2: Duplicate records
@@ -14,12 +20,21 @@ FROM retail_sales
 GROUP BY sale_id
 HAVING COUNT(*) > 1;
 
--- Check 3: Missing values
+-- Check 3: Missing and empty values
 SELECT *
 FROM retail_sales
-WHERE customer_id IS NULL
+WHERE sale_id IS NULL
+   OR sale_date IS NULL
+   OR customer_id IS NULL
+   OR city IS NULL
+   OR TRIM(city) = ''
+   OR product IS NULL
+   OR TRIM(product) = ''
+   OR category IS NULL
+   OR TRIM(category) = ''
    OR quantity IS NULL
-   OR unit_price IS NULL;
+   OR unit_price IS NULL
+   OR unit_cost IS NULL;
 
 -- Check 4: Invalid values
 SELECT *
@@ -28,7 +43,8 @@ WHERE quantity <= 0
    OR unit_price <= 0
    OR unit_cost < 0;
 
--- Check 5: Business rule validation
+-- Check 5: Identify below-cost sales for review
+-- Below-cost sales may be valid promotional sales.
 SELECT *
 FROM retail_sales
 WHERE unit_price < unit_cost;
