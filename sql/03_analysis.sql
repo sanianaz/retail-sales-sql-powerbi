@@ -15,9 +15,17 @@ SELECT DATE_FORMAT(sale_date, '%Y-%m') AS sales_month, SUM(quantity*unit_price) 
 -- 5. Which city generates the most revenue?
 SELECT city, SUM(quantity*unit_price) AS revenue FROM retail_sales GROUP BY city ORDER BY revenue DESC;
 
--- 6. Which customers purchased more than five times?
-SELECT customer_id, COUNT(*) AS transactions FROM retail_sales GROUP BY customer_id HAVING COUNT(*) > 5 ORDER BY transactions DESC, customer_id;
+-- 6. Which customers have more than five transactions,
+-- and how much revenue do they generate?
 
+SELECT
+    customer_id,
+    SUM(quantity * unit_price) AS total_revenue,
+    COUNT(*) AS total_transactions
+FROM retail_sales
+GROUP BY customer_id
+HAVING COUNT(*) > 5
+ORDER BY total_transactions DESC, customer_id ASC;
 -- 7. What is the average transaction value?
 SELECT AVG(quantity*unit_price) AS average_transaction_value FROM retail_sales;
 
