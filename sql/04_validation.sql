@@ -5,7 +5,6 @@
 USE retail_portfolio;
 
 -- Check 1: Record count reconciliation
--- Expected count based on documented dataset baseline
 
 SELECT
     COUNT(*) AS actual_records,
@@ -54,7 +53,7 @@ WHERE quantity <= 0
    OR unit_cost < 0;
 
 
--- Check 5: Identify below-cost sales for review
+-- Check 5: Below-cost sales requiring review
 -- Below-cost sales may be valid promotional sales.
 
 SELECT *
